@@ -8,11 +8,11 @@
     "category": "General",
     "versions": [
       {
-        "version": "0.1.3.0",
-        "changelog": "Inject the Wrapped home menu link dynamically via ASP.NET middleware instead of writing index.html on disk, and match menu routes by hash across locales.",
+        "version": "0.1.5.0",
+        "changelog": "Fall back to title lookup for missing posters, wire library genres/release years/cast & faces into Wrapped stats, fix list slide clipping on laptop viewports, and replace leftover Jellystat footer labels.",
         "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/cybermonkey144/jellyfin-wrapped-site/plugin/wrapped_0.1.3.0.zip",
-        "checksum": "7f825039651d237542774882e41b57fe",
+        "sourceUrl": "https://raw.githubusercontent.com/cybermonkey144/jellyfin-wrapped-site/plugin/wrapped_0.1.5.0.zip",
+        "checksum": "8a12604b2d0abd7b301d0a4cba7e6236",
         "timestamp": "2026-12-06T00:00:00Z"
       }
     ]
