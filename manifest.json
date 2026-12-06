@@ -8,11 +8,11 @@
     "category": "General",
     "versions": [
       {
-        "version": "0.1.0.0",
-        "changelog": "Sidebar Wrapped page, stats from Playback Reporting and the activity log.",
+        "version": "0.1.1.0",
+        "changelog": "Home menu entry so every signed-in user can open Wrapped.",
         "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/cybermonkey144/jellyfin-wrapped-site/plugin/wrapped_0.1.0.0.zip",
-        "checksum": "17366d91ed51687043745108f8d14131",
+        "sourceUrl": "https://raw.githubusercontent.com/cybermonkey144/jellyfin-wrapped-site/plugin/wrapped_0.1.1.0.zip",
+        "checksum": "47ead0217d1e81c8d7cb6a039011aff3",
         "timestamp": "2026-12-06T00:00:00Z"
       }
     ]
