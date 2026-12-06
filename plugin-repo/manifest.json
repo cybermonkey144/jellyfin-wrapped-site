@@ -1,0 +1,20 @@
+[
+  {
+    "guid": "c42d2e05-46d2-456f-bbc8-195effcba2e5",
+    "name": "Wrapped",
+    "overview": "A year in review for this Jellyfin server.",
+    "description": "Spotify Wrapped-style stats from the Playback Reporting database and Jellyfin's activity log. Posters, genres and cast come from the local library.",
+    "owner": "jellystat_stats",
+    "category": "General",
+    "versions": [
+      {
+        "version": "0.1.0.0",
+        "changelog": "Sidebar Wrapped page, stats from Playback Reporting and the activity log.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/cybermonkey144/jellyfin-wrapped-site/main/plugin-repo/wrapped_0.1.0.0.zip",
+        "checksum": "17366d91ed51687043745108f8d14131",
+        "timestamp": "2026-12-06T00:00:00Z"
+      }
+    ]
+  }
+]
