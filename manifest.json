@@ -8,12 +8,12 @@
     "category": "General",
     "versions": [
       {
-        "version": "0.1.6.0",
-        "changelog": "Replace the home banner with an animated-border card with a dismiss button, and turn the Wrapped menu link into an outlined pill once it has been opened.",
+        "version": "0.1.7.0",
+        "changelog": "Add cached remote poster fallback via Jellyfin metadata providers for deleted titles, fix Most-Watched Faces laptop layout, and add server privacy / user opt-out controls.",
         "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/cybermonkey144/jellyfin-wrapped-site/plugin/wrapped_0.1.6.0.zip",
-        "checksum": "11223a94b5d1aca13e49cbedb615a19d",
-        "timestamp": "2026-12-06T12:00:00Z"
+        "sourceUrl": "https://raw.githubusercontent.com/cybermonkey144/jellyfin-wrapped-site/plugin/wrapped_0.1.7.0.zip",
+        "checksum": "dbe1522cfd1381990db30fbe547e96af",
+        "timestamp": "2026-12-06T15:20:00Z"
       }
     ]
   }
