@@ -8,12 +8,12 @@
     "category": "General",
     "versions": [
       {
-        "version": "0.1.9.0",
-        "changelog": "Add Enable/Disable admin toggle, Year/Season selector (including All time and Last year), and dynamic year labels across the UI and home banner.",
+        "version": "0.1.9.1",
+        "changelog": "Fix Dashboard -> Plugins -> Wrapped Settings opening the Wrapped story instead of the plugin configuration page.",
         "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/cybermonkey144/jellyfin-wrapped-site/plugin/wrapped_0.1.9.0.zip",
-        "checksum": "65e35b09ca60ab82dfcbf7692caeecbc",
-        "timestamp": "2026-12-07T11:31:00Z"
+        "sourceUrl": "https://raw.githubusercontent.com/cybermonkey144/jellyfin-wrapped-site/plugin/wrapped_0.1.9.1.zip",
+        "checksum": "ef662a34673fd7f99361115567daa005",
+        "timestamp": "2026-12-07T11:50:00Z"
       }
     ]
   }
