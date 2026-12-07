@@ -8,12 +8,12 @@
     "category": "General",
     "versions": [
       {
-        "version": "0.1.8.0",
-        "changelog": "Show top actors, directors, or titles on the server outro podium when user names are hidden.",
+        "version": "0.1.9.0",
+        "changelog": "Add Enable/Disable admin toggle, Year/Season selector (including All time and Last year), and dynamic year labels across the UI and home banner.",
         "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/cybermonkey144/jellyfin-wrapped-site/plugin/wrapped_0.1.8.0.zip",
-        "checksum": "2f48df0bb4caca2192fb8b4cf03e7cb6",
-        "timestamp": "2026-12-06T16:20:00Z"
+        "sourceUrl": "https://raw.githubusercontent.com/cybermonkey144/jellyfin-wrapped-site/plugin/wrapped_0.1.9.0.zip",
+        "checksum": "65e35b09ca60ab82dfcbf7692caeecbc",
+        "timestamp": "2026-12-07T11:31:00Z"
       }
     ]
   }
